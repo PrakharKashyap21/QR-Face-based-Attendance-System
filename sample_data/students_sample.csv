@@ -1,0 +1,51 @@
+student_id,full_name,email,phone,department
+STU001,Aarav Mehta,aarav.mehta001@example.com,0000000001,Computer Science
+STU002,Riya Sharma,riya.sharma002@example.com,0000000002,Electronics
+STU003,Kabir Verma,kabir.verma003@example.com,0000000003,Mechanical
+STU004,Ananya Rao,ananya.rao004@example.com,0000000004,Civil
+STU005,Ishaan Kapoor,ishaan.kapoor005@example.com,0000000005,Information Technology
+STU006,Meera Iyer,meera.iyer006@example.com,0000000006,Computer Science
+STU007,Vihaan Nair,vihaan.nair007@example.com,0000000007,Electronics
+STU008,Saanvi Joshi,saanvi.joshi008@example.com,0000000008,Mechanical
+STU009,Aditya Kulkarni,aditya.kulkarni009@example.com,0000000009,Civil
+STU010,Kavya Menon,kavya.menon010@example.com,0000000010,Information Technology
+STU011,Arjun Singh,arjun.singh011@example.com,0000000011,Computer Science
+STU012,Diya Patel,diya.patel012@example.com,0000000012,Electronics
+STU013,Rohan Gupta,rohan.gupta013@example.com,0000000013,Mechanical
+STU014,Nisha Bansal,nisha.bansal014@example.com,0000000014,Civil
+STU015,Dev Malhotra,dev.malhotra015@example.com,0000000015,Information Technology
+STU016,Tara Chatterjee,tara.chatterjee016@example.com,0000000016,Computer Science
+STU017,Krish Reddy,krish.reddy017@example.com,0000000017,Electronics
+STU018,Aisha Khan,aisha.khan018@example.com,0000000018,Mechanical
+STU019,Yash Agarwal,yash.agarwal019@example.com,0000000019,Civil
+STU020,Priya Sinha,priya.sinha020@example.com,0000000020,Information Technology
+STU021,Neel Desai,neel.desai021@example.com,0000000021,Computer Science
+STU022,Avni Shah,avni.shah022@example.com,0000000022,Electronics
+STU023,Harsh Vora,harsh.vora023@example.com,0000000023,Mechanical
+STU024,Simran Gill,simran.gill024@example.com,0000000024,Civil
+STU025,Manav Bhatia,manav.bhatia025@example.com,0000000025,Information Technology
+STU026,Ira Saxena,ira.saxena026@example.com,0000000026,Computer Science
+STU027,Reyansh Jain,reyansh.jain027@example.com,0000000027,Electronics
+STU028,Myra Thomas,myra.thomas028@example.com,0000000028,Mechanical
+STU029,Dhruv Pillai,dhruv.pillai029@example.com,0000000029,Civil
+STU030,Navya Bose,navya.bose030@example.com,0000000030,Information Technology
+STU031,Ayaan Khanna,ayaan.khanna031@example.com,0000000031,Computer Science
+STU032,Kiara Dutta,kiara.dutta032@example.com,0000000032,Electronics
+STU033,Vedant Mishra,vedant.mishra033@example.com,0000000033,Mechanical
+STU034,Zoya Ansari,zoya.ansari034@example.com,0000000034,Civil
+STU035,Parth Trivedi,parth.trivedi035@example.com,0000000035,Information Technology
+STU036,Anika Roy,anika.roy036@example.com,0000000036,Computer Science
+STU037,Rudra Pandey,rudra.pandey037@example.com,0000000037,Electronics
+STU038,Jiya Thakur,jiya.thakur038@example.com,0000000038,Mechanical
+STU039,Om Prakash,om.prakash039@example.com,0000000039,Civil
+STU040,Shreya Nambiar,shreya.nambiar040@example.com,0000000040,Information Technology
+STU041,Advait Shetty,advait.shetty041@example.com,0000000041,Computer Science
+STU042,Inaya Qureshi,inaya.qureshi042@example.com,0000000042,Electronics
+STU043,Samar Ghosh,samar.ghosh043@example.com,0000000043,Mechanical
+STU044,Anvi Chopra,anvi.chopra044@example.com,0000000044,Civil
+STU045,Nakul Bhardwaj,nakul.bhardwaj045@example.com,0000000045,Information Technology
+STU046,Saisha Arora,saisha.arora046@example.com,0000000046,Computer Science
+STU047,Eshan Banerjee,eshan.banerjee047@example.com,0000000047,Electronics
+STU048,Pihu Mehra,pihu.mehra048@example.com,0000000048,Mechanical
+STU049,Raghav Suri,raghav.suri049@example.com,0000000049,Civil
+STU050,Maahi Narang,maahi.narang050@example.com,0000000050,Information Technology
