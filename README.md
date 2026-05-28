@@ -111,8 +111,6 @@ The app creates runtime data inside `data/`:
 - `data/encodings/`
 - `data/exports/`
 
-These files are ignored by Git so real student data, face images, QR codes, and attendance records are not uploaded.
-
 ## Privacy Note
 
-Use only synthetic data in public repositories. Do not commit real student records, face images, generated encodings, database files, or QR codes.
+Used only synthetic data in public repositories. Do not commit real student records, face images, generated encodings, database files, or QR codes.
